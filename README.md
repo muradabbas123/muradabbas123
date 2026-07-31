@@ -3,7 +3,7 @@
 - 🔭 I’m currently working on jsProjects
 - 🌱 I’m currently learning reactjs
 - 📫 How to reach me: muradhuyaios@gmail.com
-- ⚡ Fun fact: i love to write except code
+- ⚡ Fun fact: i love to CODE except code
 
 
 # 💻 Tech Stack:
