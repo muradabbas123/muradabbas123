@@ -1,8 +1,6 @@
                                                               ## Hi there 👋
 
 - 🔭 I’m currently working on jsProjects
-- 🌱 I’m currently learning REACTjs AND jsDSA
-- ⚡ Fun fact: i love to CODE except code
 
 
 # 💻 Tech Stack:
